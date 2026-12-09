@@ -1,5 +1,11 @@
 # BEAVER-EDGE — Middleware 2026 artifact
 
+[![Paper](https://img.shields.io/badge/Paper-ACM%20Middleware%202026-2D98BB?logo=acm)](https://doi.org/10.1145/3801927.3810472)
+[![ACM Artifacts Evaluated: Functional](https://img.shields.io/badge/ACM%20Artifacts%20Evaluated-Functional-FF3A56?logo=acm)](https://doi.org/10.1145/3801927.3810472)
+[![Evaluated Code](https://img.shields.io/badge/Evaluated%20Code-middleware26--artifacts-1F6FB2?logo=github)](https://github.com/beaver-edge/middleware26-artifacts)
+[![Reproduction Dataset](https://img.shields.io/badge/Reproduction%20Dataset-middleware26-2E8B57?logo=github)](https://github.com/beaver-edge/middleware26)
+[![License](https://img.shields.io/badge/License-MIT-1E2A3A)](./LICENSE)
+
 Artifact for the paper **Autopilots Need Parachutes: Lessons Learned from LLM-Automated Embedded ML Pipelines**.
 
 BEAVER-EDGE uses an LLM to generate, validate, and automatically repair code for five embedded-ML pipeline tasks. This package runs all five workflows in Docker with a single script and reports, for each one, the task result and, separately, the framework status. The paper claims this artifact supports are listed under [Major claims](#major-claims).
