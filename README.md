@@ -1,7 +1,8 @@
 # BEAVER-EDGE — Middleware 2026 artifact
 
-[![Paper](https://img.shields.io/badge/Paper-ACM%20Middleware%202026-2D98BB?logo=acm)](https://doi.org/10.1145/3801927.3810472)
-[![ACM Artifacts Evaluated: Functional](https://img.shields.io/badge/ACM%20Artifacts%20Evaluated-Functional-FF3A56?logo=acm)](https://doi.org/10.1145/3801927.3810472)
+[![Framework Paper](https://img.shields.io/badge/Framework%20Paper-FGCS%202026-E9711C?logo=elsevier)](https://doi.org/10.1016/j.future.2026.108697)
+[![Paper](https://img.shields.io/badge/Paper-ACM%20Middleware%202026-0085CA?logo=acm)](https://doi.org/10.1145/3801927.3810472)
+[![ACM Artifacts Evaluated: Functional](https://img.shields.io/badge/ACM%20Artifacts%20Evaluated-Functional-FF3A56?logo=acm)](https://doi.org/10.1145/3801927.3810472)<br>
 [![Evaluated Code](https://img.shields.io/badge/Evaluated%20Code-middleware26--artifacts-1F6FB2?logo=github)](https://github.com/beaver-edge/middleware26-artifacts)
 [![Reproduction Dataset](https://img.shields.io/badge/Reproduction%20Dataset-middleware26-2E8B57?logo=github)](https://github.com/beaver-edge/middleware26)
 [![License](https://img.shields.io/badge/License-MIT-1E2A3A)](./LICENSE)
@@ -222,3 +223,40 @@ docker run --rm -it -v "$PWD/.env:/artifact/.env:ro" noahwu/beaver-edge:middlewa
 If you built the image yourself with ./build-image.sh, use beaver-edge-artifact:middleware26 instead.
 
 Inside the container, run `bash scripts/container/run-task.sh --provider openrouter data` for a single task, or `python -m pytest tests -q` for the offline tests.
+
+
+## Citation
+
+If you use BEAVER-EDGE in your research, please cite:
+
+```bibtex
+@article{WU2026108697,
+  title    = {BEAVER-EDGE: An LLM-orchestrated framework for edge AI lifecycle management automation},
+  author   = {Wu, Guanghan and Morabito, Roberto},
+  journal  = {Future Generation Computer Systems},
+  volume   = {185},
+  pages    = {108697},
+  year     = {2026},
+  issn     = {0167-739X},
+  doi      = {10.1016/j.future.2026.108697},
+  url      = {https://doi.org/10.1016/j.future.2026.108697},
+  keywords = {Edge AI, Embedded machine learning, Lifecycle management, Large language models, Code generation, Automation}
+}
+
+@inproceedings{10.1145/3801927.3810472,
+  title     = {Autopilots Need Parachutes: Lessons Learned from LLM-Automated Embedded ML Pipelines},
+  author    = {Morabito, Roberto and Wu, Guanghan},
+  booktitle = {Proceedings of the 27th International Middleware Conference},
+  series    = {Middleware '26},
+  pages     = {146--159},
+  numpages  = {14},
+  year      = {2026},
+  isbn      = {9798400726217},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  location  = {Tarragona, Spain},
+  doi       = {10.1145/3801927.3810472},
+  url       = {https://doi.org/10.1145/3801927.3810472},
+  keywords  = {embedded machine learning, large language models, middleware systems, automated software pipelines, code generation}
+}
+```
